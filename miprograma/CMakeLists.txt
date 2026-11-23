@@ -2,7 +2,7 @@
 # toolchain file and module path of the fxSDK
 
 cmake_minimum_required(VERSION 3.15)
-project(MyAddin)
+project(t_isoseles)
 
 include(GenerateG1A)
 include(GenerateG3A)
@@ -40,7 +40,7 @@ elseif("${FXSDK_PLATFORM_LONG}" STREQUAL fxCG50)
     NAME "triangul" ICONS assets-cg/icon-uns.png assets-cg/icon-sel.png)
 elseif("${FXSDK_PLATFORM_LONG}" STREQUAL fx9860G_G3A)
   generate_g3a(TARGET myaddin OUTPUT "MyAddin-fx.g3a"
-    NAME "MyAddin-fx" ICONS assets-cg/icon-uns.png assets-cg/icon-sel.png)
+    NAME "t_isoseles" ICONS assets-cg/icon-uns.png assets-cg/icon-sel.png)
 elseif("${FXSDK_PLATFORM_LONG}" STREQUAL fxCP)
   generate_hh2_bin(TARGET myaddin OUTPUT "MyAddin-hh2.bin")
 endif()

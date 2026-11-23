@@ -1,0 +1,9 @@
+injerto90.png:
+  name: injerto90
+  type: bopti-image
+  format: rgb565
+  
+injerto_inclinado.png:
+  name: injerto_inclinado
+  type: bopti-image
+format: rgb565

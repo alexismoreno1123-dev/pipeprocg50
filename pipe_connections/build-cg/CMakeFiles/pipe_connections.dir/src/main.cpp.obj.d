@@ -1,0 +1,22 @@
+CMakeFiles/pipe_connections.dir/src/main.cpp.obj: \
+ /workspaces/pipeprocg50/pipe_connections/src/main.cpp \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/display.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/defs/types.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/defs/attributes.h \
+ /home/codespace/.local/share/fxsdk/sysroot/lib/gcc/sh3eb-elf/14.1.0/include/stddef.h \
+ /home/codespace/.local/share/fxsdk/sysroot/lib/gcc/sh3eb-elf/14.1.0/include/stdint.h \
+ /home/codespace/.local/share/fxsdk/sysroot/lib/gcc/sh3eb-elf/14.1.0/include/stdint-gcc.h \
+ /home/codespace/.local/share/fxsdk/sysroot/lib/gcc/sh3eb-elf/14.1.0/include/stdbool.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/sys/types.h \
+ /home/codespace/.local/share/fxsdk/sysroot/lib/gcc/sh3eb-elf/14.1.0/include/stdarg.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/defs/call.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/config.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/display-cg.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/image.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/keyboard.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/keycodes.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/gint.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/gint/intc.h \
+ /home/codespace/.local/share/fxsdk/sysroot/sh3eb-elf/include/stdio.h \
+ /workspaces/pipeprocg50/pipe_connections/src/fuentes.h \
+ /workspaces/pipeprocg50/pipe_connections/src/imagenes.h

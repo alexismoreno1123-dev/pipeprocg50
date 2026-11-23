@@ -1,0 +1,3 @@
+/workspaces/pipeprocg50/pipe_connections/build-cg/CMakeFiles/pipe_connections.dir
+/workspaces/pipeprocg50/pipe_connections/build-cg/CMakeFiles/edit_cache.dir
+/workspaces/pipeprocg50/pipe_connections/build-cg/CMakeFiles/rebuild_cache.dir

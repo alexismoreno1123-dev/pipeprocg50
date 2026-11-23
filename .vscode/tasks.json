@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Generar imágenes y compilar",
+			"type": "shell",
+			"command": "python3",
+			"args": [
+				"-c",
+				"from PIL import Image; from pathlib import Path; import subprocess; base=Path('/home/codespace/.vscode-remote/data/agentSessionData/7f54168c-033f-4a60-8697-65bf04f0aa66/attachments'); specs=[('4a043175-051f-479f-a988-656434597a83','injerto90.png'),('8c977da8-feaa-49b4-91f8-57aebf193373','injerto_inclinado.png')]; [(lambda im,n: (im.thumbnail((154,154)),im.save(Path('pipe_connections/assets-cg')/n)))(Image.open(next((base/folder).rglob('*.png'))).convert('RGB'),name) for folder,name in specs]; subprocess.run(['cmake','-S','pipe_connections','-B','pipe_connections/build-cg'],check=True); subprocess.run(['cmake','--build','pipe_connections/build-cg','-j2'],check=True)"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
